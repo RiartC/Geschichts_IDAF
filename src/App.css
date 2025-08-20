@@ -1,0 +1,180 @@
+/* Root Container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+  background-color: #f9fafb;
+  border: solid black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Allgemeines Styling */
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Helvetica;
+  font-size: 16px;
+  color: #333;
+  background-color: #f3f4f6;
+  line-height: 1.6;
+  width: 90%;
+  margin: 0 auto;
+  background-image: url("assets/GeldHintergrund.jpg");
+  background-size: contain;
+}
+
+/* Header */
+header {
+  background-color: #303179;
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+.navbar {
+  background-color: #ffffff;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  border-radius: 5px;
+  margin: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+.navbar a {
+  text-decoration: none;
+  color: #314ea1;
+  font-weight: bold;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 5px;
+}
+.navbar a:hover {
+  background-color: #314ea1;
+  color: #fff;
+}
+
+/* Flashcard Styling */
+.flashcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 350px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Cards */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 200px;
+  background-color: #c1d1ff;
+  color: #333;
+  font-size: 1.5em;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Navigation Buttons */
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 20px;
+}
+.nav-button {
+  background-color: #314ea1;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1.2em;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.nav-button:hover {
+  background-color: #314ea1;
+  transform: scale(1.1);
+}
+.navigation span {
+  color: #666;
+  font-size: 1em;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background-color: #303179;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+footer p {
+  margin: 0;
+}
+footer a {
+  color: #bbdefb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #e3f2fd;
+}
+
+
+iframe {
+  display: block; /* Standardwert "inline" wird zu block geändert */
+  margin: 0 auto; /* Horizontal zentrieren */
+  width: 80%; /* Passe die Breite des iframes an */
+  height: 550px; /* Passe die Höhe des iframes an */
+  border: 2px solid #333; /* Optional: Rahmen um das iframe */
+  border-radius: 10px; /* Optional: Abgerundete Ecken */
+}
+
+
+/* Standard-Styling für das Bild */
+img {
+  transition: transform 0.3s ease; /* Sanfter Übergang */
+}
+
+/* Hover-Effekt */
+img:hover {
+  transform: scale(1.2); /* Vergrößert das Bild auf 120% */
+}
+
+
